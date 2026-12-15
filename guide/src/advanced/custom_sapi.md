@@ -3,7 +3,8 @@
 ext-php-rs allows you to implement a fully custom SAPI (Server API) in Rust
 using the `Sapi` trait. This lets you embed the PHP engine inside your own
 server, such as an HTTP framework, a message queue consumer, or any other
-application that needs to drive PHP request processing.
+application that needs to drive PHP request processing. It needs the `embed`
+feature and PHP 8.2 or later.
 
 ## Overview
 

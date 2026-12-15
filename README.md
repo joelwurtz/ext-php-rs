@@ -115,7 +115,7 @@ best resource at the moment. This can be viewed at [docs.rs].
 ## Requirements
 
 - Linux, macOS or Windows-based operating system.
-- PHP 8.1 or later.
+- PHP 8.1 or later. The `embed` feature needs PHP 8.2 or later.
   - No support is planned for earlier versions of PHP.
   - PHP versions, that no longer receive security updates, will no longer be
     supported. They might still work, but no guarantees are made.

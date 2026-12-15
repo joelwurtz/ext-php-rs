@@ -236,6 +236,15 @@ fn check_php_version(api_version: u32) -> Result<()> {
         );
     }
 
+    // The embed code uses the SAPI and engine API of PHP 8.2.
+    #[cfg(feature = "embed")]
+    if version < ApiVersion::Php82 {
+        anyhow::bail!(
+            "the `embed` feature needs PHP 8.2 or later, but the PHP version is {}",
+            version.cfg_name()
+        );
+    }
+
     ext_php_rs_build::emit_php_cfg_flags(version);
 
     Ok(())

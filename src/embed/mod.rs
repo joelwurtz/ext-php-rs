@@ -1,9 +1,8 @@
 //! Provides implementations for running php code from rust.
 //! It only works on linux for now and you should have `php-embed` installed
 //!
-//! This crate was only test with PHP 8.2 please report any issue with other
-//! version You should only use this crate for test purpose, it's not production
-//! ready
+//! It needs PHP 8.2 or later. You should only use this crate for test purpose,
+//! it's not production ready
 
 mod context;
 mod ffi;
